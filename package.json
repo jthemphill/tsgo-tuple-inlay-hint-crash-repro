@@ -1,0 +1,20 @@
+{
+  "name": "tsgo-tuple-inlay-hint-crash-repro",
+  "version": "1.0.0",
+  "description": "Reproduces https://github.com/microsoft/typescript-go/issues/2039",
+  "homepage": "https://github.com/jthemphill/tsgo-inlay-hint-crash-repro#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jthemphill/tsgo-inlay-hint-crash-repro.git"
+  },
+  "license": "ISC",
+  "author": "Jeff Hemphill",
+  "type": "module",
+  "main": "index.ts",
+  "scripts": {
+    "test": "tsgo --noEmit"
+  },
+  "devDependencies": {
+    "@typescript/native-preview": "~7.0.0-dev.20251108.1"
+  }
+}
